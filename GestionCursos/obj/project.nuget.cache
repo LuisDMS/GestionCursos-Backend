@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "qQJeUkf40k8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Usuario\\Desktop\\GestionCursos\\GestionCursos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
